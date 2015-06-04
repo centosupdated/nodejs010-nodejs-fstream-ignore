@@ -3,8 +3,8 @@
 %{?nodejs_find_provides_and_requires}
 
 Name:       %{?scl_prefix}nodejs-fstream-ignore
-Version:    0.0.7
-Release:    2%{?dist}
+Version:    1.0.2
+Release:    1%{?dist}
 Summary:    A file stream object that can ignore files by globs
 # a copy of the BSD license will be included in the next upstream release
 # https://github.com/isaacs/fstream-ignore/commit/f5b9b1d981ff98ce1c92d4eac2b1aa91a142e421
@@ -44,6 +44,9 @@ rm -rf %{buildroot}
 %doc README.md example LICENSE
 
 %changelog
+* Fri Jan 09 2015 Tomas Hrcka <thrcka@redhat.com> - 1.0.2-3
+- New upstream release 1.0.2
+
 * Thu Oct 17 2013 Tomas Hrcka <thrcka@redhat.com> - 0.0.7-2
 - replace provides and requires with macro
 
